@@ -1,0 +1,3 @@
+Welcome to the SpaceGrantMachineVision wiki!
+
+More content coming...
