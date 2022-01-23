@@ -11,7 +11,7 @@ Again, make sure the settings are selected like below.
 At the end of the installation, **DO** press *Disable path length limit*.  
 [[/images/Python_Setup_4.png|Python Setup 4]]  
   
-Python should now be usable, but a restart may be required for the commmands to work in a terminal session.  
+Python should now be usable, but a restart may be required for the commands to work in a terminal session.  
 
 ### Installing Libraries
 Packages can be installed with `pip3 install <library>`. To install all the packages for this project, use `pip3 install -r ./requirements.txt`. NOTE: On Linux packages should be installed as root (with `sudo`).  
