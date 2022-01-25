@@ -6,5 +6,5 @@ Source code should be placed in the **Source** folder. The Source README contain
 Any data files that are not nessecary for source code to run should be placed in the **Data** folder.  
 
 [Terminal Tutorial](<./Terminal\ Tutorial>) - A small tutorial on how to navigate using a command-line shell.  
-[Git Tutorial](<./Git\ Tutorial>) - A tutorial on how to use git for our project.  
+[Git Tutorial](<./Git%20Tutorial>) - A tutorial on how to use git for our project.  
 [Python Tutorial](<./Python>) - A tutorial on how to use Python for our application.  
