@@ -1,7 +1,9 @@
 ### Intro
 This small tutorial highlights the basics of the command-line/terminal.  
+  
 A command-line (CLI) shell is based on the original interface that was used to interact with personal computers before the GUI. Basically, GUIs are hard to make but command-lines are comparatively easy.  
-There are multiple different shells that can be used depending on the platform. On Linux and MacOS, BASH is the most popular. On Windows, PowerShell and Command Prompt are avaliable by default. PowerShell is more powerfull than Command Prompt and behaves more like BASH, so I recommend using that.
+  
+There are multiple different shells that can be used depending on the platform. On Linux and MacOS, BASH is the most popular. On Windows, PowerShell and Command Prompt are avaliable by default. PowerShell is more powerfull than Command Prompt and behaves more like BASH, so I recommend using that.  
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Konsole_icon_breeze.svg/96px-Konsole_icon_breeze.svg.png" width="100"> <img src="https://media.idownloadblog.com/wp-content/uploads/2015/01/Terminal-icon-Yosemite.png" width="100"> <img src="https://img.search.brave.com/ifAMd8uqrAjq9jO2QqgBedS8RGR39WGs5AQva1yTYB4/rs:fit:630:630:1/g:ce/aHR0cDovL2lzMy5t/enN0YXRpYy5jb20v/aW1hZ2UvdGh1bWIv/TXVzaWMxMTgvdjQv/NDEvYWMvZmIvNDFh/Y2ZiMjMtOTJkMS00/NDQ5LTIxZWMtYTgw/MTI3MzhiNmZiL3Nv/dXJjZS8xMjAweDYz/MGJiLmpwZw" width="100">  
 
 ### Directory Structure
