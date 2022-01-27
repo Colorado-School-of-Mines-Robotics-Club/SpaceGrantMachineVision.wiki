@@ -20,6 +20,7 @@ For the sake of simplicity, I suggest using the GUI implemented into VSCode for 
  - `git fetch` - Downloads any changes made to the remote repository and inserts them into the local repository.  
  - `git log` - Shows the history of the repository. If you want a nicely formatted log (including branches), I suggest this command: `git log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit`.  
  - `git diff` - By default, shows the difference between the last commit and the files currently being tracked.  
+ - `git checkout -m <branch>` - Switches the local repository to the specified branch.  
 
 ### Cloning this repository
 This GitHub repository is now public, so you may not be prompted to sign-in.  
