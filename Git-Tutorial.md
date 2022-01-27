@@ -28,3 +28,5 @@ This GitHub repository is now public, so you may not be prompted to sign-in.
 1. Navigate your terminal session to the folder that you want the repo to be cloned into.  
 2. Use `git clone <repo url>` to clone a repo. This repo can be cloned with `git clone https://github.com/Colorado-School-of-Mines-Robotics-Club/SpaceGrantMachineVision`. Adding `-b <branch> to the clone command will clone a specific branch.  
 3. Code!  
+  
+Our coding strategy on the [Home page](<./Home>).  
