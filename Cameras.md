@@ -32,3 +32,33 @@ Simply calls stopSources on the CaptureManager
 
 ### loadUndistortionFiles
 Loads the npy files at the given directory in the config file. 
+
+
+
+
+
+## CaptureManager.py
+This file declares a singleton CaptureManager class which uses threads to acquire and queue frames from the given video sources.
+### init
+Creates ThreadedCapture objects for each source and puts them in a dictionary. 
+
+### haveCamerasRead
+Iterates over all ThreadedCapture objects and checks if they have all begun acquiring frames.
+
+### getFrame
+Returns the newest (or next if using a video file) frame in the video stream. 
+
+### getFrames
+Returns all frames from getFrame in a dictionary for each capture source.
+
+### updateFPS
+Updates the delay (polling rate) of a given thread.
+
+### updateAllFPS
+Updates all capture sources with the given delay (or polling rate).
+
+### stopSource
+Stops the given capture source
+
+### stopSources
+Stops all capture sources. 
